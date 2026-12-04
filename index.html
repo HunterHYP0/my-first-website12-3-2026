@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+</head>
+
+<body>
+    <header>
+        <h1>My First Website</h1>
+        <nav class="main-nav">
+            <a href="index.html">About</a>
+            <a href="Our-Cats.html">Projects</a>
+            <a href="Favorite-Foods.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="box" id="box1">
+            <h2>This is my very first website!</h2>
+            <p>I am currently attending Campus Academy where I am working towards an associates degree in Information
+                Technology. Growing up my family had always struggled to make ends meet and never really tried to get
+                ahead. I want to be the first in my family to go to college and get a degree to have the ablility to
+                provide for my future family and give them a better life than what I had growing up.</p>
+        </section>
+
+        <section class="box" id="box2">
+            <h2>Technology & Hands-On Work</h2>
+            <p>Technology has always peaked my interest and I have always wanted to persue a career in the field. I have
+                always been very hands on whether it is fixing a computer issue or fixing my car. I love learning new
+                things and really diving in to what makes something work.</p>
+        </section>
+
+        <section class="box" id="box3">
+            <h2>Growing Up With Animals</h2>
+            <p>Aside from my interest in technology, I love animals, cars and food. Growing up we had a total of 11
+                pets. We had 4 dogs, 2 cats, and 5 parrots. A lot of the time people think of my home growing up as a
+                zoo, but I loved it.</p>
+            <img src="zoo.jpg" alt="Various zoo animals including a giraffe, elephant, lion, zebra, tiger, and rhino">
+
+
+            <p id="petFactText">Click the button below to see a quick breakdown of my childhood pets!</p>
+            <button type="button" id="petFactBtn" class="submit-btn">Show Pet Breakdown</button>
+        </section>
+
+        <section class="box" id="box3">
+            <h2>Our Cats and Toy List</h2>
+            <p>We have 2 cats that my Girlfriend Emily and I love very much: our 1 year old Lewis and our 7 month old
+                Clark.</p>
+
+
+            <section class="box cat-fact-box">
+                <h2>Random Cat Fact</h2>
+                <p id="catFactDisplay" class="cat-fact-text">Click the button below to learn a fun fact about cats!</p>
+                <button type="button" id="fetchCatFactBtn" class="submit-btn">Get New Cat Fact</button>
+            </section>
+
+
+            <div class="form-group" style="margin-top: 20px;">
+                <label for="toyInput" class="form-label">Add a Toy or Treat for Lewis and Clark:</label>
+                <input type="text" id="toyInput" placeholder="EX: Feather Wand">
+                <button type="button" id="addToyBtn" class="submit-btn" style="margin-top: 10px;">Add to List</button>
+            </div>
+            <ul id="toyList" class="toy-list"></ul>
+        </section>
+
+
+        <section class="box" id="box1">
+            <h2>Lewis</h2>
+            <img src="lewis.jpg" alt="Lewis the 1 year old cat">
+            <p>Lewis is our 1 year old domestic long haired cat. He is a very calm and loving cat. He loves to play with
+                his toys and
+                loves being held.</p>
+        </section>
+
+        <section class="box" id="box2">
+            <h2>Clark</h2>
+            <img src="clark.jpg" alt="Clark the 7 month old kitten">
+            <p>Clark is our 7 month old Lynx Point Siamese kitten. He is a very playful and affectionate cat. He loves
+                to play with anything he can get his paws on and
+                cuddle with us.</p>
+        </section>
+
+
+    </main>
+
+
+    <script src="script.js"></script>
+    <footer> &copy; CapStone assignment Hunter Smith 2026</footer>
+</body>
+
+</html>
